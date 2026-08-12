@@ -1,0 +1,5 @@
+{
+  "version": "2.2.0",
+  "download_url": "https://github.com/linye181/YuTuBe-Downloader-Releases/releases/latest",
+  "notes": "新增固定公网更新渠道；旧版启动发现新版后自动打开 GitHub 更新页面。"
+}
